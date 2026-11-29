@@ -53,7 +53,7 @@ const PRODUCTS_DATA = [
     ingredients: 'Bizcocho artesanal, leche condensada, leche evaporada, crema de leche de vaca, merengue italiano y canela suave.',
     allergens: 'Contiene gluten, leche y huevo.',
     image: 'assets/images/torta-tres-leches.png',
-    popular: false
+    popular: true
   },
   {
     id: 'panqueque-trufa',
@@ -71,22 +71,6 @@ const PRODUCTS_DATA = [
     image: 'assets/images/torta-panqueque-trufa.jpg',
     popular: true
   },
-  {
-    id: 'torta-personalizada',
-    category: 'tradicionales',
-    categoryName: 'Tortas Tradicionales ⭐',
-    badge: 'Personalizable',
-    badgeClass: 'badge-gold',
-    name: 'Torta Temática Personalizada',
-    portions: '20 a 25 porciones',
-    prepTime: '48 hrs anticipación',
-    price: 35000,
-    shortDesc: 'Diseño a elección para cumpleaños, aniversarios y celebraciones familiares en San Bernardo con dedicatoria y decoración especial.',
-    ingredients: 'Sabor a elección (bizcocho o panqueque), rellenos a convenir (manjar, frambuesa, chocolate, trufa) y decorado en buttercream o fondant.',
-    allergens: 'Consultar según diseño y sabor elegido.',
-    image: 'assets/images/torta-personalizada.jpg',
-    popular: false
-  },
 
   // --- Categoría 2: Cupcakes y Minipasteles ---
   {
@@ -95,7 +79,7 @@ const PRODUCTS_DATA = [
     categoryName: 'Cupcakes y Minipasteles 🧁',
     badge: 'Pack x6 Unidades',
     badgeClass: 'badge-rose',
-    name: 'Caja Variada Surtida de Cupcakes',
+    name: 'Caja Variada Surtida (Pack de 6 unidades)',
     portions: '6 unidades surtidas',
     prepTime: 'Mismo día / Inmediato',
     price: 10500,
@@ -106,27 +90,11 @@ const PRODUCTS_DATA = [
     popular: true
   },
   {
-    id: 'cupcakes-red-velvet-12',
-    category: 'cupcakes',
-    categoryName: 'Cupcakes y Minipasteles 🧁',
-    badge: 'Pack x12 Gourmet',
-    badgeClass: 'badge-gold',
-    name: 'Caja Gourmet Red Velvet (12 un)',
-    portions: '12 unidades gourmet',
-    prepTime: '24 hrs anticipación',
-    price: 19000,
-    shortDesc: 'Mini ponqués con el inconfundible color rojo terciopelo, textura ultra suave con sutil toque de cacao y coronados con frosting de queso crema.',
-    ingredients: 'Harina de repostería, buttermilk, cacao suave, extracto natural de vainilla y frosting de queso crema Philadelphia.',
-    allergens: 'Contiene gluten, huevo y leche.',
-    image: 'assets/images/cupcakes-red-velvet.jpg',
-    popular: true
-  },
-  {
     id: 'cheesecake-frutos-rojos',
     category: 'cupcakes',
     categoryName: 'Cupcakes y Minipasteles 🧁',
     badge: 'Porción Individual',
-    badgeClass: 'badge-rose',
+    badgeClass: 'badge-gold',
     name: 'Minipastel Cheesecake Frutos Rojos',
     portions: '1 porción generosa',
     prepTime: 'Entrega en el día',
@@ -135,57 +103,7 @@ const PRODUCTS_DATA = [
     ingredients: 'Queso crema de alta calidad, galletas artesanales de avena y mantequilla, azúcar rubia y coulis de frutos del bosque.',
     allergens: 'Contiene derivados lácteos y gluten.',
     image: 'assets/images/cheesecake-frutos-rojos.jpg',
-    popular: false
-  },
-
-  // --- Categoría 3: Opciones Saludables e Inclusivas ---
-  {
-    id: 'torta-vegana-choco',
-    category: 'inclusivas',
-    categoryName: 'Línea Inclusiva & Saludable 🌿',
-    badge: '100% Vegana',
-    badgeClass: 'badge-mint',
-    name: 'Torta Vegana Choco-Frambuesa',
-    portions: '12 a 15 porciones',
-    prepTime: '24 hrs anticipación',
-    price: 29900,
-    shortDesc: 'Elaborada completamente a base de plantas, 100% libre de lácteos y huevos. Bizcocho húmedo de cacao con coulis de frambuesas frescas naturales.',
-    ingredients: 'Harina integral orgánica, cacao puro sin aditivos, leche de almendras casera, aceite de coco virgen y frambuesas naturales del sur.',
-    allergens: 'Apto para veganos y alérgicos a la proteína de leche de vaca (APLV). Contiene frutos secos (almendra).',
-    image: 'assets/images/torta-vegana-choco.jpg',
     popular: true
-  },
-  {
-    id: 'torta-sin-azucar',
-    category: 'inclusivas',
-    categoryName: 'Línea Inclusiva & Saludable 🌿',
-    badge: 'Sin Azúcar Añadida',
-    badgeClass: 'badge-mint',
-    name: 'Torta Sin Azúcar Frutos Rojos',
-    portions: '15 porciones',
-    prepTime: '24 hrs anticipación',
-    price: 31000,
-    shortDesc: 'Endulzada 100% con alulosa y estevia pura. Bizcocho de vainilla liviano relleno de crema chantilly light y abundantes frutos rojos frescos.',
-    ingredients: 'Harina de trigo fina, alulosa pura, estevia grado repostería, crema vegetal liviana sin azúcar y frutos del bosque frescos.',
-    allergens: 'Apta para personas que controlan el azúcar o diabetes. Contiene gluten y leche.',
-    image: 'assets/images/torta-sin-azucar.jpg',
-    popular: true
-  },
-  {
-    id: 'especialidad-sin-gluten',
-    category: 'inclusivas',
-    categoryName: 'Línea Inclusiva & Saludable 🌿',
-    badge: 'Sin Gluten (Gluten-Free)',
-    badgeClass: 'badge-mint',
-    name: 'Postre Individual Sin Gluten Certificado',
-    portions: '1 porción individual',
-    prepTime: 'Envasado seguro',
-    price: 4500,
-    shortDesc: 'Delicioso minipastel elaborado en área aislada con harinas alternativas certificadas (arroz, mandioca y maíz) para celíacos.',
-    ingredients: 'Mix de harinas sin gluten certificadas, manjar artesanal sin gluten ni lactosa, mantequilla clarificada y nueces.',
-    allergens: '100% Libre de Gluten / Apto Celíacos. Contiene leche y huevo.',
-    image: 'assets/images/postre-sin-gluten.jpg',
-    popular: false
   }
 ];
 
